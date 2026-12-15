@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yjrjj7z7b7et4.kimi.page/sitemap.xml
